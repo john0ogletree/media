@@ -1,5 +1,7 @@
 # Rebuilds the 12 page pictures that the README shows, from the live page.
-# Start it from the Actions tab: Rebuild screenshots -> Run workflow.
+# It starts by itself when the jao.life page changes: the Link-in-bio workflow
+# sends a "page-changed" event. You can also start it from the Actions tab:
+# Rebuild screenshots -> Run workflow.
 # If the push is refused, turn on Settings -> Actions -> General ->
 # Workflow permissions -> Read and write.
 name: Rebuild screenshots
@@ -11,6 +13,8 @@ on:
         description: Commit the new pictures
         type: boolean
         default: true
+  repository_dispatch:
+    types: [page-changed]
 
 permissions:
   contents: write
@@ -51,7 +55,7 @@ jobs:
           ls -l $changed
 
       - name: Keep the pictures without publishing
-        if: ${{ inputs.publish == false }}
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish == false }}
         uses: actions/upload-artifact@v4
         with:
           name: page-pictures
@@ -59,7 +63,7 @@ jobs:
           retention-days: 7
 
       - name: Commit and push
-        if: ${{ inputs.publish }}
+        if: ${{ github.event_name == 'repository_dispatch' || inputs.publish }}
         run: |
           git config user.name john0ogletree
           git config user.email jo783750@gmail.com
