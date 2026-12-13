@@ -2,8 +2,8 @@
 # It starts by itself when the jao.life page changes: the Link-in-bio workflow
 # sends a "page-changed" event.
 # The frames folder holds the bezels and shadows. The build puts the page
-# picture inside them, so the frame pixels never change from run to run. You can also start it from the Actions tab:
-# Rebuild screenshots -> Run workflow.
+# picture inside them, so the frame pixels never change from run to run.
+# You can also start it from the Actions tab: Rebuild screenshots -> Run workflow.
 # If the push is refused, turn on Settings -> Actions -> General ->
 # Workflow permissions -> Read and write.
 name: Rebuild screenshots
