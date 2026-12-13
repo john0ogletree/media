@@ -1,0 +1,59 @@
+# Rebuilds the 12 page pictures that the README shows, from the live page.
+# Start it from the Actions tab: Rebuild screenshots -> Run workflow.
+# If the push is refused, turn on Settings -> Actions -> General ->
+# Workflow permissions -> Read and write.
+name: Rebuild screenshots
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Commit the new pictures
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-shots
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Playwright and Chromium
+        run: |
+          npm i --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+
+      - name: Build the pictures
+        run: node tools/make-shots.mjs --out jao
+
+      - name: Keep the pictures without publishing
+        if: ${{ inputs.publish == false }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: page-pictures
+          path: jao/*.png
+          retention-days: 7
+
+      - name: Commit and push
+        if: ${{ inputs.publish }}
+        run: |
+          git config user.name john0ogletree
+          git config user.email jo783750@gmail.com
+          git add jao
+          if git diff --staged --quiet; then
+            echo "The pictures did not change."
+            exit 0
+          fi
+          git commit -m "Rebuild the page pictures"
+          git push
