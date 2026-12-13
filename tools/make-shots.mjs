@@ -3,13 +3,14 @@
 // Node 20 or later.
 //   npm i playwright && npx playwright install chromium
 //   node tools/make-shots.mjs --out jao
+//   node tools/make-shots.mjs --frames frames --out jao
 //
-// It reads the current pictures from media.jao.life and uses them as frames,
-// so the bezels, shadows and labels stay as they are. Only the page inside
-// each frame is new. The two phone strips are drawn here, at the old sizes.
+// The bezels, shadows and labels stay as they are. Only the page inside each
+// frame is new. With --frames it reads the frame pictures from a folder; else
+// it reads them from media.jao.life. The two phone strips are drawn here.
 
 import { chromium } from 'playwright';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -63,7 +64,8 @@ async function capture(browser, url, shot, scheme) {
   return png;
 }
 
-async function download(name) {
+async function loadFrame(name, frames) {
+  if (frames) return readFile(path.join(frames, `${name}.png`));
   const res = await fetch(`${MEDIA}/${name}.png?cb=${Date.now()}`, { signal: AbortSignal.timeout(20000) });
   if (!res.ok) throw new Error(`cannot read the frame ${name}: HTTP ${res.status}`);
   return Buffer.from(await res.arrayBuffer());
@@ -134,7 +136,7 @@ async function buildStrip(browser, strip, url) {
   return png;
 }
 
-export async function makeShots({ browser, url = 'https://jao.life/', out = 'jao', log = console.log } = {}) {
+export async function makeShots({ browser, url = 'https://jao.life/', out = 'jao', frames = '', log = console.log } = {}) {
   const fresh = new URL(url);
   fresh.searchParams.set('cb', String(Date.now()));
   const page_url = fresh.toString();
@@ -149,7 +151,7 @@ export async function makeShots({ browser, url = 'https://jao.life/', out = 'jao
         const name = `${shot.name}-${scheme}`;
         const [cw, ch] = shot.canvas;
         const [, , pw, ph] = shot.page;
-        const frame = await download(name);
+        const frame = await loadFrame(name, frames);
         const pageShot = await capture(browser, page_url, shot, scheme);
         const [sw, sh] = pngSize(pageShot);
         if (sw !== pw || sh !== ph) log(`WARNING ${name}: page picture is ${sw} by ${sh}, not ${pw} by ${ph}`);
@@ -188,7 +190,7 @@ if (isMain) {
   };
   const browser = await chromium.launch();
   try {
-    await makeShots({ browser, url: arg('--url', 'https://jao.life/'), out: arg('--out', 'jao') });
+    await makeShots({ browser, url: arg('--url', 'https://jao.life/'), out: arg('--out', 'jao'), frames: arg('--frames', '') });
   } finally {
     await browser.close();
   }

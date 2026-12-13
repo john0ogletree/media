@@ -1,6 +1,8 @@
 # Rebuilds the 12 page pictures that the README shows, from the live page.
 # It starts by itself when the jao.life page changes: the Link-in-bio workflow
-# sends a "page-changed" event. You can also start it from the Actions tab:
+# sends a "page-changed" event.
+# The frames folder holds the bezels and shadows. The build puts the page
+# picture inside them, so the frame pixels never change from run to run. You can also start it from the Actions tab:
 # Rebuild screenshots -> Run workflow.
 # If the push is refused, turn on Settings -> Actions -> General ->
 # Workflow permissions -> Read and write.
@@ -39,7 +41,12 @@ jobs:
           npx playwright install --with-deps chromium
 
       - name: Build the pictures
-        run: node tools/make-shots.mjs --out jao
+        run: |
+          if [ ! -d frames ]; then
+            # The first run keeps the frames that the pictures have today.
+            node tools/make-shots.mjs --out frames
+          fi
+          node tools/make-shots.mjs --frames frames --out jao
 
       - name: Shrink the pictures
         run: |
@@ -67,7 +74,7 @@ jobs:
         run: |
           git config user.name john0ogletree
           git config user.email jo783750@gmail.com
-          git add jao
+          git add jao frames
           if git diff --staged --quiet; then
             echo "The pictures did not change."
             exit 0
