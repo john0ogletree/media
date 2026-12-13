@@ -37,6 +37,19 @@ jobs:
       - name: Build the pictures
         run: node tools/make-shots.mjs --out jao
 
+      - name: Shrink the pictures
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq pngquant
+          changed=$(git status --porcelain -- jao | cut -c4-)
+          if [ -z "$changed" ]; then
+            echo "No picture changed."
+            exit 0
+          fi
+          # pngquant exits 98 when a picture would get larger and is kept as is.
+          pngquant --force --skip-if-larger --quality=70-90 --strip --ext .png $changed || [ $? -eq 98 ]
+          ls -l $changed
+
       - name: Keep the pictures without publishing
         if: ${{ inputs.publish == false }}
         uses: actions/upload-artifact@v4
