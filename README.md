@@ -9,4 +9,6 @@ Every picture shows the live page. The remaining pictures are static files, and 
 
 The index shows one column on phones and two columns from 700 px wide. Its text and spacing scale from a watch to a wide TV.
 
+The `resume-site/` folder is a git submodule for the resume site. The `resume/` folder holds its pictures.
+
 The sites have no build step and no npm.
