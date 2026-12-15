@@ -7,4 +7,6 @@ Screenshots for [jao.life](https://jao.life) and [resume.jao.life](https://resum
 
 Every picture shows the live page. The remaining pictures are static files, and there is no tool to rebuild them.
 
+The index shows one column on phones and two columns from 700 px wide. Its text and spacing scale from a watch to a wide TV.
+
 The sites have no build step and no npm.
