@@ -1,13 +1,16 @@
-// Rebuilds the 12 page pictures that the README shows, from the live page.
+// Rebuilds the page pictures that the README shows, from the live page.
 //
 // Node 20 or later.
 //   npm i playwright && npx playwright install chromium
 //   node tools/make-shots.mjs --out jao
 //   node tools/make-shots.mjs --frames frames --out jao
+//   node tools/make-shots.mjs --frames frames --url https://resume.jao.life/ --out resume
 //
 // The bezels, shadows and labels stay as they are. Only the page inside each
 // frame is new. With --frames it reads the frame pictures from a folder; else
 // it reads them from media.jao.life. The two phone strips are drawn here.
+// For resume.jao.life the script also writes footer-light.png and
+// footer-dark.png: the live page scrolled to its footer, inside the laptop frame.
 
 import { chromium } from 'playwright';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -24,6 +27,9 @@ const SHOTS = [
   { name: 'laptop',       w: 1280, h: 800,  dpr: 1,   canvas: [1354, 874],  page: [37, 37, 1280, 800],    radius: 0  },
   { name: 'tv',           w: 1920, h: 1080, dpr: 1,   canvas: [1988, 1148], page: [34, 34, 1920, 1080],   radius: 0  },
 ];
+
+const LAPTOP = SHOTS.find((shot) => shot.name === 'laptop');
+const FOOTER_SHOT = { ...LAPTOP, name: 'footer', frame: 'laptop', footer: true };
 
 // canvas in px, scale from CSS px to canvas px, gap in CSS px, title, phone list
 const STRIPS = [
@@ -58,6 +64,11 @@ async function capture(browser, url, shot, scheme) {
   await page.waitForSelector('.dock', { timeout: 20000 });
   await page.waitForFunction(() => getComputedStyle(document.documentElement).getPropertyValue('--end-space').trim().length > 0, null, { timeout: 10000 }).catch(() => {});
   await page.evaluate(() => document.fonts.ready);
+  if (shot.footer) {
+    await page.waitForSelector('[data-site-footer-links] a', { state: 'visible', timeout: 20000 });
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+    await page.waitForTimeout(600);
+  }
   await page.waitForTimeout(400);
   const png = await page.screenshot();
   await ctx.close();
@@ -145,13 +156,14 @@ export async function makeShots({ browser, url = 'https://jao.life/', out = 'jao
 
   const sheet = await browser.newContext({ viewport: { width: 100, height: 100 }, deviceScaleFactor: 1 });
   const sheetPage = await sheet.newPage();
+  const shots = new URL(url).hostname === 'resume.jao.life' ? [...SHOTS, FOOTER_SHOT] : SHOTS;
   try {
-    for (const shot of SHOTS) {
+    for (const shot of shots) {
       for (const scheme of ['light', 'dark']) {
         const name = `${shot.name}-${scheme}`;
         const [cw, ch] = shot.canvas;
         const [, , pw, ph] = shot.page;
-        const frame = await loadFrame(name, frames);
+        const frame = await loadFrame(`${shot.frame ?? shot.name}-${scheme}`, frames);
         const pageShot = await capture(browser, page_url, shot, scheme);
         const [sw, sh] = pngSize(pageShot);
         if (sw !== pw || sh !== ph) log(`WARNING ${name}: page picture is ${sw} by ${sh}, not ${pw} by ${ph}`);
