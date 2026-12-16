@@ -8,10 +8,6 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: update-peer-submodules
-  cancel-in-progress: false
-
 jobs:
   update-resume:
     if: github.event_name == 'workflow_dispatch' || !startsWith(github.event.head_commit.message, 'Update submodule pointers')
