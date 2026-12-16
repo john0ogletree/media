@@ -1,9 +1,10 @@
 # Pictures
 
-Screenshots for [jao.life](https://jao.life) and [resume.jao.life](https://resume.jao.life), served at [media.jao.life](https://media.jao.life).
+Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.life) and [calc.jao.life](https://calc.jao.life), served at [media.jao.life](https://media.jao.life).
 
 - `jao/` — the link page: two phone strips, plus its share card and tab icon.
 - `resume/` — the resume: two phone strips, the two print shots and its share card.
+- `calc/` — the calculator: its share card.
 
 Every picture shows the live page. The remaining pictures are static files, and there is no tool to rebuild them.
 
