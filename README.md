@@ -1,11 +1,13 @@
 # Pictures
 
-Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.life) and [calc.jao.life](https://calc.jao.life), served at [media.jao.life](https://media.jao.life).
+Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.life), [calc.jao.life](https://calc.jao.life), [check.jao.life](https://check.jao.life) and [privacy.jao.life](https://privacy.jao.life), served at [media.jao.life](https://media.jao.life).
 
 - `favicon.svg` — the tab icon for media.jao.life.
 - `jao/` — the link page: two phone strips, plus its share card and tab icon.
 - `resume/` — the resume: two phone strips, the two print shots and its share card.
 - `calc/` — the calculator: its share card.
+- `check/` — the Origin Checker: its share card.
+- `privacy/` — the privacy policy: its share card.
 - `tip/` — the tip dialog: its tab icon.
 
 Every picture shows the live page. The remaining pictures are static files, and there is no tool to rebuild them.
