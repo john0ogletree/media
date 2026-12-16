@@ -9,6 +9,6 @@ Every picture shows the live page. The remaining pictures are static files, and 
 
 The index shows one column on phones and two columns from 700 px wide. Its text and spacing scale from a watch to a wide TV.
 
-The `resume-site/` folder is a git submodule for the resume site. The `resume/` folder holds its pictures.
+The `resume-site/` folder is a git submodule for the resume site. The `resume/` folder holds its pictures. A workflow in the resume repo moves the `resume-site/` pointer when the resume repo changes. The workflow here in `.github/workflows/update-peer-submodules.yml` moves this repo's pointer in the resume repo when this repo changes.
 
 The sites have no build step and no npm.
