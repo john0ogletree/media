@@ -1,6 +1,6 @@
 # Pictures
 
-Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.life), [calc.jao.life](https://calc.jao.life), [check.jao.life](https://check.jao.life) and [privacy.jao.life](https://privacy.jao.life), served at [media.jao.life](https://media.jao.life).
+Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.life), [calc.jao.life](https://calc.jao.life), [check.jao.life](https://check.jao.life), [midnight.jao.life](https://midnight.jao.life) and [privacy.jao.life](https://privacy.jao.life), served at [media.jao.life](https://media.jao.life).
 
 - `favicon.svg` — the favicon for media.jao.life.
 - `og.png` — the share card for media.jao.life.
@@ -8,6 +8,7 @@ Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.
 - `resume/` — the resume: two phone strips, the two print shots, plus its share card and favicon.
 - `calc/` — the calculator: its share card and favicon.
 - `check/` — the Origin Checker: its share card and favicon.
+- `midnight/` — the daily countdown: its favicon.
 - `privacy/` — the privacy policy: its share card and favicon.
 - `tip/` — the tip dialog: its favicon.
 
