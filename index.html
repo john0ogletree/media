@@ -6,21 +6,21 @@
   <link rel="preconnect" href="https://resume.jao.life" />
   <title>Pictures — jao.life</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <meta name="description" content="Screenshots of jao.life and resume.jao.life." />
+  <meta name="description" content="Screenshots of jao.life and resume.jao.life, plus share cards and favicons for all the sites." />
   <link rel="canonical" href="https://media.jao.life/" />
   <!-- A link shared to Bluesky, X or a chat now shows a card with a picture -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="media.jao.life" />
   <meta property="og:title" content="Pictures — jao.life" />
-  <meta property="og:description" content="Screenshots of jao.life and resume.jao.life." />
+  <meta property="og:description" content="Screenshots of jao.life and resume.jao.life, plus share cards and favicons for all the sites." />
   <meta property="og:url" content="https://media.jao.life/" />
   <meta property="og:image" content="https://media.jao.life/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Pictures — screenshots of jao.life and resume.jao.life" />
+  <meta property="og:image:alt" content="Pictures — screenshots of jao.life and resume.jao.life, plus share cards and favicons" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Pictures — jao.life" />
-  <meta name="twitter:description" content="Screenshots of jao.life and resume.jao.life." />
+  <meta name="twitter:description" content="Screenshots of jao.life and resume.jao.life, plus share cards and favicons for all the sites." />
   <meta name="twitter:image" content="https://media.jao.life/og.png" />
   <meta name="color-scheme" content="light dark" />
   <style>
@@ -47,8 +47,16 @@
     .grid img { display:block; width:100%; height:auto; }
     .grid span { display:block; padding:clamp(6px,1vw,12px) clamp(8px,1.2vw,14px);
       font-size:clamp(0.75rem,0.25vw + 0.65rem,0.95rem); color:var(--muted); }
+    .grid.icons { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .grid.icons a { display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;
+      gap:clamp(6px,1.2vw,14px); padding:clamp(12px,2vw,28px) clamp(8px,1.2vw,16px); }
+    .grid.icons img { width:clamp(40px,4.5vw,72px); height:auto; }
+    .grid.icons span { padding:0; overflow-wrap:anywhere; }
     @media (min-width:700px) {
       .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    }
+    @media (max-width:340px) {
+      .grid.icons { grid-template-columns:1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
       .grid a { transition:none; }
@@ -58,7 +66,7 @@
 <body>
   <main>
     <h1>Pictures</h1>
-    <p class="lead">Screenshots of <a href="https://jao.life">jao.life</a> and <a href="https://resume.jao.life">resume.jao.life</a>.</p>
+    <p class="lead">Screenshots of <a href="https://jao.life">jao.life</a> and <a href="https://resume.jao.life">resume.jao.life</a>, plus share cards and favicons for all the sites.</p>
     <h2>jao.life</h2>
     <div class="grid">
         <a href="jao/phones-android.png"><img src="jao/phones-android.png" alt="jao.life on four Android phone sizes" loading="lazy"><span>android sizes</span></a>
@@ -70,6 +78,21 @@
         <a href="resume/phones.png"><img src="resume/phones.png" alt="resume.jao.life on six phone sizes" loading="lazy"><span>phone sizes</span></a>
         <a href="resume/print-a4.png"><img src="resume/print-a4.png" alt="print a4" loading="lazy"><span>print a4</span></a>
         <a href="resume/print-head.png"><img src="resume/print-head.png" alt="print head" loading="lazy"><span>print head</span></a>
+    </div>
+    <h2>Share cards</h2>
+    <div class="grid">
+        <a href="jao/og.png"><img src="jao/og.png" alt="Share card for jao.life: John Ogletree, independent developer, designer and creator" loading="lazy"><span>jao.life</span></a>
+        <a href="resume/og.png"><img src="resume/og.png" alt="Share card for resume.jao.life: John Ogletree, developer and designer, open to remote work" loading="lazy"><span>resume.jao.life</span></a>
+        <a href="calc/og.png"><img src="calc/og.png" alt="Share card for calc.jao.life: Calculator, a private calculator that works offline" loading="lazy"><span>calc.jao.life</span></a>
+        <a href="check/og.png"><img src="check/og.png" alt="Share card for check.jao.life: Origin Checker, hand-written checks on any file" loading="lazy"><span>check.jao.life</span></a>
+        <a href="privacy/og.png"><img src="privacy/og.png" alt="Share card for privacy.jao.life: Privacy Policy, how I handle data on jao.life and its sites" loading="lazy"><span>privacy.jao.life</span></a>
+        <a href="og.png"><img src="og.png" alt="Share card for media.jao.life: Pictures, screenshots of jao.life and resume.jao.life" loading="lazy"><span>media.jao.life</span></a>
+    </div>
+    <h2>Favicons</h2>
+    <div class="grid icons">
+        <a href="favicon.svg"><img src="favicon.svg" width="32" height="32" alt="Favicon for media.jao.life: a mint picture on a dark square" loading="lazy"><span>media.jao.life</span></a>
+        <a href="jao/favicon.svg"><img src="jao/favicon.svg" width="32" height="32" alt="Favicon for jao.life: a white J on a dark square" loading="lazy"><span>jao.life</span></a>
+        <a href="tip/favicon.svg"><img src="tip/favicon.svg" width="32" height="32" alt="Favicon for tip.jao.life: a lime T on a dark square" loading="lazy"><span>tip.jao.life</span></a>
     </div>
   </main>
 </body>
