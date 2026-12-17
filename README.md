@@ -5,10 +5,10 @@ Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.
 - `favicon.svg` — the favicon for media.jao.life.
 - `og.png` — the share card for media.jao.life.
 - `jao/` — the link page: two phone strips, plus its share card and favicon.
-- `resume/` — the resume: two phone strips, the two print shots and its share card.
-- `calc/` — the calculator: its share card.
-- `check/` — the Origin Checker: its share card.
-- `privacy/` — the privacy policy: its share card.
+- `resume/` — the resume: two phone strips, the two print shots, plus its share card and favicon.
+- `calc/` — the calculator: its share card and favicon.
+- `check/` — the Origin Checker: its share card and favicon.
+- `privacy/` — the privacy policy: its share card and favicon.
 - `tip/` — the tip dialog: its favicon.
 
 Every screenshot shows the live page. The share cards and favicons are static files, and there is no tool to rebuild them.
