@@ -1,4 +1,0 @@
-[submodule "resume"]
-	path = resume-site
-	url = https://github.com/john0ogletree/resume.git
-	branch = main
