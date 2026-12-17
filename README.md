@@ -13,7 +13,7 @@ Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.
 
 Every screenshot shows the live page. The share cards and favicons are static files, and there is no tool to rebuild them.
 
-The index loads the shared data script from `data.jao.life`, which adds the global footer. It shows the jao.life and resume.jao.life screenshots, then every share card and favicon. The screenshot and share card grids show one column on phones and two columns from 700 px wide. The favicon row shows three columns, or one column at 340 px wide and below. Text and spacing scale from a watch to a wide TV.
+The index shows the jao.life and resume.jao.life screenshots, then every share card and favicon. The screenshot and share card grids show one column on phones and two columns from 700 px wide. The favicon row shows three columns, or one column at 340 px wide and below. Text and spacing scale from a watch to a wide TV.
 
 The `resume/` folder holds the pictures for the resume site.
 
