@@ -52,6 +52,11 @@
       gap:clamp(6px,1.2vw,14px); padding:clamp(12px,2vw,28px) clamp(8px,1.2vw,16px); }
     .grid.icons img { width:clamp(40px,4.5vw,72px); height:auto; }
     .grid.icons span { padding:0; overflow-wrap:anywhere; }
+    .privacy-foot { margin-top:clamp(1.5rem,3vw,2.5rem); padding-top:clamp(0.75rem,1.5vw,1rem);
+      border-top:1px solid var(--line); font-size:clamp(0.75rem,0.25vw + 0.65rem,0.95rem); }
+    .privacy-foot a { color:var(--muted); text-decoration:underline; text-underline-offset:0.15em; }
+    .privacy-foot a:hover { color:var(--text); }
+    .privacy-foot a:focus-visible { outline:2px solid var(--link); outline-offset:2px; }
     @media (min-width:700px) {
       .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
     }
@@ -94,6 +99,7 @@
         <a href="jao/favicon.svg"><img src="jao/favicon.svg" width="32" height="32" alt="Favicon for jao.life: a white J on a dark square" loading="lazy"><span>jao.life</span></a>
         <a href="tip/favicon.svg"><img src="tip/favicon.svg" width="32" height="32" alt="Favicon for tip.jao.life: a lime T on a dark square" loading="lazy"><span>tip.jao.life</span></a>
     </div>
+    <footer class="privacy-foot"><a href="https://privacy.jao.life/">Privacy policy</a></footer>
   </main>
 </body>
 </html>
