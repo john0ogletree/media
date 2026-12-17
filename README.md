@@ -1,6 +1,6 @@
 # Pictures
 
-Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.life), [calc.jao.life](https://calc.jao.life), [check.jao.life](https://check.jao.life), [privacy.jao.life](https://privacy.jao.life) and [scam.jao.life](https://scam.jao.life), served at [media.jao.life](https://media.jao.life).
+Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.life), [calc.jao.life](https://calc.jao.life), [check.jao.life](https://check.jao.life) and [privacy.jao.life](https://privacy.jao.life), served at [media.jao.life](https://media.jao.life).
 
 - `favicon.svg` — the favicon for media.jao.life.
 - `og.png` — the share card for media.jao.life.
@@ -9,7 +9,6 @@ Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.
 - `calc/` — the calculator: its share card and favicon.
 - `check/` — the Origin Checker: its share card and favicon.
 - `privacy/` — the privacy policy: its share card and favicon.
-- `scam/` — the Scam Checker: its share card and favicon.
 - `tip/` — the tip dialog: its favicon.
 
 Every screenshot shows the live page. The share cards and favicons are static files, and there is no tool to rebuild them.
