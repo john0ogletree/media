@@ -8,7 +8,7 @@ Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.
 - `resume/` — the resume: two phone strips, the two print shots, plus its share card and favicon.
 - `calc/` — the calculator: its share card and favicon.
 - `check/` — the Origin Checker: its share card and favicon.
-- `midnight/` — the daily countdown: its share card and favicon.
+- `midnight/` — the daily countdown: its share card, favicon and app icons.
 - `privacy/` — the privacy policy: its share card and favicon.
 - `tip/` — the tip dialog: its favicon.
 
