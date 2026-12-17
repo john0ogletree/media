@@ -23,6 +23,10 @@
   <meta name="twitter:description" content="Screenshots of jao.life and resume.jao.life, plus share cards and favicons for all the sites." />
   <meta name="twitter:image" content="https://media.jao.life/og.png" />
   <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="https://media.jao.life/apple-touch-icon.png" />
   <style>
     :root { color-scheme:light dark; --bg:#fbfbfa; --text:#17171a; --muted:#5c5c66; --line:#e4e4e8; --card:#ffffff; --link:#1f5f4b; }
     @media (prefers-color-scheme: dark) {
@@ -107,5 +111,12 @@
     </div>
     <footer class="privacy-foot"><a href="https://privacy.jao.life/">Privacy policy</a></footer>
   </main>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./sw.js').catch(function () {});
+      });
+    }
+  </script>
 </body>
 </html>

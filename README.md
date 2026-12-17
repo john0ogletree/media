@@ -4,15 +4,16 @@ Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.
 
 - `favicon.svg` — the favicon for media.jao.life.
 - `og.png` — the share card for media.jao.life.
-- `jao/` — the link page: two phone strips, plus its share card and favicon.
-- `resume/` — the resume: two phone strips, the two print shots, plus its share card and favicon.
-- `calc/` — the calculator: its share card and favicon.
-- `check/` — the Origin Checker: its share card and favicon.
+- `icon-192.png`, `icon-512.png` and `apple-touch-icon.png` — the app icons for media.jao.life.
+- `jao/` — the link page: two phone strips, plus its share card, favicon and app icons.
+- `resume/` — the resume: two phone strips, the two print shots, plus its share card, favicon and app icons.
+- `calc/` — the calculator: its share card, favicon and app icons.
+- `check/` — the Origin Checker: its share card, favicon and app icons.
 - `midnight/` — the daily countdown: its share card, favicon and app icons.
-- `privacy/` — the privacy policy: its share card and favicon.
+- `privacy/` — the privacy policy: its share card, favicon and app icons.
 - `tip/` — the tip dialog: its favicon.
 
-Every screenshot shows the live page. The share cards and favicons are static files, and there is no tool to rebuild them.
+Every screenshot shows the live page. The share cards, favicons and app icons are static files, and there is no tool to rebuild them. Each site has its own web manifest in its own repo; the app icons live here. The media page has its own manifest and a small service worker (`manifest.webmanifest` and `sw.js`), so it can be added to a home screen and opens with no network.
 
 The index shows the jao.life and resume.jao.life screenshots, then every share card and favicon. It ends with a footer link to the privacy policy at `privacy.jao.life`. The screenshot and share card grids show one column on phones and two columns from 700 px wide. The favicon row shows three columns, or one column at 340 px wide and below. Text and spacing scale from a watch to a wide TV.
 
