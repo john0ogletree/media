@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#ffffff"] { fill: #0a0a0a; }
+      [fill="#000000"] { fill: #ffffff; }
+      [stroke="#000000"] { stroke: #ffffff; }
+      [stroke="#ffffff"] { stroke: #0a0a0a; }
+    }
+  </style>
   <rect width="64" height="64" fill="#ffffff"/>
   <g transform="translate(6.63,0.73) scale(1.18)">
     <path d="M 16.85 29.47 A 11 11 0 1 1 26.15 29.47" fill="none" stroke="#000000" stroke-width="5.2" stroke-linecap="butt"/>
