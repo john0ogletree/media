@@ -1,8 +1,33 @@
-// Keeps the pictures page itself so it opens with no network.
-// The page has its styles inside it, so the page is the only file it keeps.
+// Keeps the pictures page and the pictures on it so it opens with no network.
+// The page has its styles inside it, so the page and the pictures it shows
+// are the only files it keeps.
 
-const CACHE = 'media-page-v1';
-const FILES = ['./', './index.html'];
+const CACHE = 'media-page-v2';
+const FILES = [
+  './',
+  './index.html',
+  './jao/phones-android.png',
+  './jao/phones.png',
+  './resume/phones-android.png',
+  './resume/phones.png',
+  './resume/print-a4.png',
+  './resume/print-head.png',
+  './jao/og.png',
+  './resume/og.png',
+  './calc/og.png',
+  './check/og.png',
+  './midnight/og.png',
+  './privacy/og.png',
+  './og.png',
+  './favicon.svg',
+  './jao/favicon.svg',
+  './tip/favicon.svg',
+  './check/favicon.svg',
+  './privacy/favicon.svg',
+  './resume/favicon.svg',
+  './calc/favicon.svg',
+  './midnight/favicon.svg'
+];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
@@ -27,6 +52,8 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   if (request.mode === 'navigate') {
     event.respondWith(page(request));
+  } else if (new URL(request.url).origin === self.location.origin) {
+    event.respondWith(asset(request));
   }
 });
 
@@ -46,5 +73,20 @@ async function page(request) {
       || await cache.match('./index.html', { ignoreVary: true });
     if (kept) return kept;
     throw error;
+  }
+}
+
+// The stored picture answers first. A picture not stored yet comes from the
+// network and is kept for the next visit.
+async function asset(request) {
+  const cache = await caches.open(CACHE);
+  const kept = await cache.match(request, { ignoreSearch: true });
+  if (kept) return kept;
+  try {
+    const fresh = await fetch(request);
+    if (fresh.ok) await cache.put(request, fresh.clone());
+    return fresh;
+  } catch (error) {
+    return Response.error();
   }
 }
