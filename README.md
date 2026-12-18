@@ -1,6 +1,6 @@
 # Pictures
 
-Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.life), [calc.jao.life](https://calc.jao.life), [check.jao.life](https://check.jao.life), [midnight.jao.life](https://midnight.jao.life) and [privacy.jao.life](https://privacy.jao.life), served at [media.jao.life](https://media.jao.life).
+Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.life), [calc.jao.life](https://calc.jao.life), [check.jao.life](https://check.jao.life), [midnight.jao.life](https://midnight.jao.life), [frame.jao.life](https://frame.jao.life) and [privacy.jao.life](https://privacy.jao.life), served at [media.jao.life](https://media.jao.life).
 
 - `favicon.svg`, `favicon.ico` — the favicons for media.jao.life.
 - `og.png` — the share card for media.jao.life.
@@ -11,13 +11,14 @@ Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.
 - `calc/` — the calculator: its install screenshots, plus its share card, favicon and app icons.
 - `check/` — the Origin Checker: its install screenshots, plus its share card, favicon and app icons.
 - `midnight/` — the daily countdown: its install screenshots, plus its share card, favicon and app icons.
+- `frame/` — the Frame text update tool: its install screenshots, plus its share card, favicon and app icons.
 - `privacy/` — the privacy policy: its install screenshots, plus its share card, favicon and app icons.
 - `banner/` — the deadline notice strip: its favicon and app icons.
 - `css/` — the shared stylesheet: its favicon and app icons.
 - `tip/` — the tip dialog: its favicon and app icons.
 - `links/` — local SVG icons for the other link cards on jao.life: GoFundMe, Chuffed, GitHub, Bluesky, Facebook, Instagram, Threads, TikTok, X and Twitch.
 
-In light mode, each favicon and app icon shows the black J mark on white. jao.life keeps the mark alone. For the other sites the J ring frames one bold picture: an ID badge for the resume, a calculator, a check mark, a moon and star, a shield with a keyhole, a dollar sign for the tip widget, a flag for the banner, curly braces for css and a picture frame for the media site. Each site also has a small `favicon.ico` fallback for old browsers, bookmarks and crawlers. Each `favicon.svg` follows the light or dark setting: in dark mode the tile turns near-black (`#0a0a0a`) and the ring and picture turn white. Chrome, Edge and Firefox switch the favicon with the device setting; Safari keeps the light version. The `favicon.ico` fallback and the app icons stay light in both modes. The `links/` icons use the same white tile, near-black dark tile and dark-mode switch as the favicons.
+In light mode, each favicon and app icon shows the black J mark on white. jao.life keeps the mark alone. For the other sites the J ring frames one bold picture: an ID badge for the resume, a calculator, a check mark, a moon and star, a shield with a keyhole, a dollar sign for the tip widget, a flag for the banner, curly braces for css, a picture frame for the media site and a 9:16 frame with a 4:5 window for Frame. Each site also has a small `favicon.ico` fallback for old browsers, bookmarks and crawlers. Each `favicon.svg` follows the light or dark setting: in dark mode the tile turns near-black (`#0a0a0a`) and the ring and picture turn white. Chrome, Edge and Firefox switch the favicon with the device setting; Safari keeps the light version. The `favicon.ico` fallback and the app icons stay light in both modes. The `links/` icons use the same white tile, near-black dark tile and dark-mode switch as the favicons.
 
 Every screenshot shows the live page. The jao.life pictures show its single-column link-in-bio page: the profile header, featured Resume button, search box and stacked link cards. The share cards, favicons and app icons are static files, and there is no tool to rebuild them. Each site has its own web manifest in its own repo; the app icons and install screenshots live here. The install screenshots show each page on a phone and on a desktop screen, for the install prompt. The media page has its own manifest and a small service worker (`manifest.webmanifest` and `sw.js`), so it can be added to a home screen and opens with no network, pictures included.
 
