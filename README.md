@@ -12,7 +12,9 @@ Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.
 - `check/` — the Origin Checker: its install screenshots, plus its share card, favicon and app icons.
 - `midnight/` — the daily countdown: its install screenshots, plus its share card, favicon and app icons.
 - `privacy/` — the privacy policy: its install screenshots, plus its share card, favicon and app icons.
-- `tip/` — the tip dialog: its favicon.
+- `banner/` — the deadline notice strip: its favicon and app icons.
+- `css/` — the shared stylesheet: its favicon and app icons.
+- `tip/` — the tip dialog: its favicon and app icons.
 
 Each favicon and app icon shows the black J mark with the site name in two columns on white.
 

@@ -2,7 +2,7 @@
 // The page has its styles inside it, so the page and the pictures it shows
 // are the only files it keeps.
 
-const CACHE = 'media-page-v6';
+const CACHE = 'media-page-v7';
 const FILES = [
   './',
   './index.html',
@@ -22,6 +22,8 @@ const FILES = [
   './favicon.svg',
   './jao/favicon.svg',
   './tip/favicon.svg',
+  './banner/favicon.svg',
+  './css/favicon.svg',
   './check/favicon.svg',
   './privacy/favicon.svg',
   './resume/favicon.svg',
