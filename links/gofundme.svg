@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#ffffff"] { fill: #0a0a0a; }
+      [fill="#000000"] { fill: #ffffff; }
+      [stroke="#000000"] { stroke: #ffffff; }
+      [stroke="#ffffff"] { stroke: #0a0a0a; }
+    }
+  </style>
+  <rect width="64" height="64" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round">
+    <path d="M32 10 V 22"/>
+    <path d="M13 17 L 22 25"/>
+    <path d="M51 17 L 42 25"/>
+  </g>
+  <path d="M14 51 A18 18 0 0 1 50 51 Z" fill="#000000"/>
+</svg>

@@ -2,7 +2,7 @@
 // The page has its styles inside it, so the page and the pictures it shows
 // are the only files it keeps.
 
-const CACHE = 'media-page-v10';
+const CACHE = 'media-page-v11';
 const FILES = [
   './',
   './index.html',
@@ -28,7 +28,17 @@ const FILES = [
   './privacy/favicon.svg',
   './resume/favicon.svg',
   './calc/favicon.svg',
-  './midnight/favicon.svg'
+  './midnight/favicon.svg',
+  './links/gofundme.svg',
+  './links/chuffed.svg',
+  './links/github.svg',
+  './links/bluesky.svg',
+  './links/facebook.svg',
+  './links/instagram.svg',
+  './links/threads.svg',
+  './links/tiktok.svg',
+  './links/x.svg',
+  './links/twitch.svg'
 ];
 
 self.addEventListener('install', (event) => {
