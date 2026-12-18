@@ -2,7 +2,7 @@
 // The page has its styles inside it, so the page and the pictures it shows
 // are the only files it keeps.
 
-const CACHE = 'media-page-v4';
+const CACHE = 'media-page-v5';
 const FILES = [
   './',
   './index.html',

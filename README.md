@@ -14,6 +14,8 @@ Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.
 - `privacy/` — the privacy policy: its install screenshots, plus its share card, favicon and app icons.
 - `tip/` — the tip dialog: its favicon.
 
+Each favicon shows the black J mark with the site name in two columns on white.
+
 Every screenshot shows the live page. The share cards, favicons and app icons are static files, and there is no tool to rebuild them. Each site has its own web manifest in its own repo; the app icons and install screenshots live here. The install screenshots show each page on a phone and on a desktop screen, for the install prompt. The media page has its own manifest and a small service worker (`manifest.webmanifest` and `sw.js`), so it can be added to a home screen and opens with no network, pictures included.
 
 The index shows the jao.life and resume.jao.life screenshots, then every share card and favicon. It ends with a footer link to the privacy policy at `privacy.jao.life`. The page fills the screen at every width. The screenshot and share card grids show one column on phones and two columns from 700 px wide. The favicon row shows three columns, or one column at 340 px wide and below. Text and spacing scale from a watch to a wide TV.
