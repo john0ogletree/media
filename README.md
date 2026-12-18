@@ -16,7 +16,7 @@ Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.
 - `css/` — the shared stylesheet: its favicon and app icons.
 - `tip/` — the tip dialog: its favicon and app icons.
 
-Each favicon and app icon shows the black J mark with the site name in two columns on white. Each site also has a small `favicon.ico` fallback for old browsers, bookmarks and crawlers.
+Each favicon and app icon shows the black J mark on white. jao.life keeps the mark alone. For the other sites the J ring frames one bold picture: an ID badge for the resume, a calculator, a check mark, a moon and star, a shield with a keyhole, a dollar sign for the tip widget, a flag for the banner, curly braces for css and a picture frame for the media site. Each site also has a small `favicon.ico` fallback for old browsers, bookmarks and crawlers.
 
 Every screenshot shows the live page. The share cards, favicons and app icons are static files, and there is no tool to rebuild them. Each site has its own web manifest in its own repo; the app icons and install screenshots live here. The install screenshots show each page on a phone and on a desktop screen, for the install prompt. The media page has its own manifest and a small service worker (`manifest.webmanifest` and `sw.js`), so it can be added to a home screen and opens with no network, pictures included.
 
