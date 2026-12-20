@@ -8,5 +8,7 @@
     }
   </style>
   <rect width="64" height="64" fill="#ffffff"/>
-  <g transform="translate(8 8) scale(2)"><path fill="#000000" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></g>
+  <path d="M 28.28 42.6 A 18.5 18.5 0 1 1 39.72 42.6" fill="none" stroke="#000000" stroke-width="5.5" stroke-linecap="butt"/>
+  <path d="M 34 41.5 V 49.5 C 34 53.3 31.2 55.8 27.2 55.8 H 13.5" fill="none" stroke="#000000" stroke-width="5.2" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z" fill="#000000" transform="translate(23.78 14.78) scale(0.85174)"/>
 </svg>
