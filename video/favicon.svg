@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#ffffff"] { fill: #0a0a0a; }
+      [fill="#000000"] { fill: #ffffff; }
+      [stroke="#000000"] { stroke: #ffffff; }
+      [stroke="#ffffff"] { stroke: #0a0a0a; }
+    }
+  </style>
+  <rect width="64" height="64" fill="#ffffff"/>
+  <path d="M 28.28 42.6 A 18.5 18.5 0 1 1 39.72 42.6" fill="none" stroke="#000000" stroke-width="5.5" stroke-linecap="butt"/>
+  <path d="M 34 41.5 V 49.5 C 34 53.3 31.2 55.8 27.2 55.8 H 13.5" fill="none" stroke="#000000" stroke-width="5.2" stroke-linecap="butt" stroke-linejoin="round"/>
+  <g transform="translate(20,10.5)"><rect x="7.75" y="2" width="16.5" height="29.333" rx="4" fill="#000000"/><path d="M 12.6 10.6 L 22.4 16.667 L 12.6 22.733 Z" fill="#ffffff"/></g>
+</svg>
