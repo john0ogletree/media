@@ -28,11 +28,15 @@
   <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)" />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="apple-touch-icon" href="https://media.jao.life/apple-touch-icon.png" />
+  <link rel="stylesheet" href="https://css.jao.life/kernel.css" />
+  <script src="https://css.jao.life/site.js"></script>
   <style>
-    :root { color-scheme:light dark; --bg:#fbfbfa; --text:#17171a; --muted:#5c5c66; --line:#e4e4e8; --card:#ffffff; --link:#1f5f4b; }
+    :root { color-scheme:light dark; --bg:#fbfbfa; --text:#17171a; --muted:#5c5c66; --line:#e4e4e8; --card:#ffffff; --link:#1f5f4b; --accent:#1f5f4b; --surface:var(--card); }
     @media (prefers-color-scheme: dark) {
-      :root { --bg:#0a0a0a; --text:#ededed; --muted:#8f8f99; --line:#262626; --card:#141414; --link:#7fd0b0; }
+      :root { --bg:#0a0a0a; --text:#ededed; --muted:#8f8f99; --line:#262626; --card:#141414; --link:#7fd0b0; --accent:#7fd0b0; --surface:var(--card); }
     }
+    :root[data-theme="light"] { color-scheme:light; --bg:#fbfbfa; --text:#17171a; --muted:#5c5c66; --line:#e4e4e8; --card:#ffffff; --link:#1f5f4b; --accent:#1f5f4b; --surface:var(--card); }
+    :root[data-theme="dark"] { color-scheme:dark; --bg:#0a0a0a; --text:#ededed; --muted:#8f8f99; --line:#262626; --card:#141414; --link:#7fd0b0; --accent:#7fd0b0; --surface:var(--card); }
     * { box-sizing:border-box; margin:0; }
     html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
     body { background:var(--bg); color:var(--text); padding:calc(3.26px + 3.163vw);
@@ -71,6 +75,17 @@
     @media (prefers-reduced-motion: reduce) {
       .grid a { transition:none; }
     }
+    /* The page resets every margin and sets its own link colour above, so the
+       shared footer keeps its spacing and muted colour here. */
+    .site-foot { margin-top:calc(19.92px + 1.046vw); padding:10px 0 14px; border-top:1px solid var(--line); color:var(--muted); font-size:max(12px, calc(11.18px + 0.209vw)); line-height:1.5; text-align:center; }
+    .site-foot p { margin:6px auto; max-width:62ch; }
+    .site-foot a { color:var(--muted); }
+    .site-foot a:hover { color:var(--text); }
+    .site-foot .foot-links a { padding:0 10px; }
+    .foot-actions { margin:6px auto; }
+    .site-btn { padding:0 14px; }
+    .theme-switch { margin:6px auto 0; }
+    .theme-switch button { padding:0 12px; }
   </style>
 </head>
 <body>
@@ -99,6 +114,7 @@
         <a href="frame/og.png"><img src="frame/og.png" width="1200" height="630" alt="Share card for frame.jao.life: Frame, text updates in the 4:5 safe zone of a 9:16 story" loading="lazy"><span>frame.jao.life</span></a>
         <a href="video/og.png"><img src="video/og.png" width="1200" height="630" alt="Share card for video.jao.life: Video, a small vanilla video player with no dependencies" loading="lazy"><span>video.jao.life</span></a>
         <a href="privacy/og.png"><img src="privacy/og.png" width="1200" height="630" alt="Share card for privacy.jao.life: Privacy Policy, how I handle data on jao.life and its sites" loading="lazy"><span>privacy.jao.life</span></a>
+        <a href="tip/og.png"><img src="tip/og.png" width="1200" height="630" alt="Share card for tip.jao.life: Send a tip, five ways to pay" loading="lazy"><span>tip.jao.life</span></a>
         <a href="og.png"><img src="og.png" width="1200" height="630" alt="Share card for media.jao.life: Pictures, screenshots of jao.life and resume.jao.life" loading="lazy"><span>media.jao.life</span></a>
     </div>
     <h2>Favicons</h2>
@@ -131,7 +147,12 @@
         <a href="links/x.svg"><img src="links/x.svg" width="32" height="32" alt="Link card icon for X: the J ring around the X mark" loading="lazy"><span>x.com</span></a>
         <a href="links/twitch.svg"><img src="links/twitch.svg" width="32" height="32" alt="Link card icon for Twitch: the J ring around the chat mark" loading="lazy"><span>twitch.tv</span></a>
     </div>
-    <footer class="privacy-foot"><a href="https://privacy.jao.life/">Privacy policy</a></footer>
+    <footer class="site-foot">
+      <p>About this site: screenshots and pictures for jao.life and its sites. No cookies, no accounts, no tracking. Your theme choice is saved in this browser only.</p>
+      <p>Updated December 20, 2026.</p>
+      <div class="foot-actions"><button type="button" class="site-btn" data-share><span class="action-label">Share this page</span></button></div>
+      <nav class="foot-links" aria-label="Site links"><a href="https://jao.life/">jao.life</a> <a href="https://jao.life/updates/">Updates</a> <a href="https://privacy.jao.life/">Privacy policy</a></nav>
+    </footer>
   </main>
   <script>
     if ('serviceWorker' in navigator) {

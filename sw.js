@@ -2,7 +2,9 @@
 // The page has its styles inside it, so the page and the pictures it shows
 // are the only files it keeps.
 
-const CACHE = 'media-page-v28';
+const CACHE = 'media-page-v29';
+const CSS = 'https://css.jao.life/kernel.css';
+const SITE = 'https://css.jao.life/site.js';
 const FILES = [
   './',
   './index.html',
@@ -20,6 +22,7 @@ const FILES = [
   './frame/og.png',
   './video/og.png',
   './privacy/og.png',
+  './tip/og.png',
   './og.png',
   './favicon.svg',
   './jao/favicon.svg',
@@ -49,6 +52,15 @@ self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     await cache.addAll(FILES);
+    // Keep the shared stylesheet and script too, so the page keeps its look
+    // and its footer theme switch offline. A failure here does not stop the
+    // page cache.
+    for (const url of [CSS, SITE]) {
+      try {
+        const res = await fetch(url, { mode: 'no-cors', cache: 'no-cache' });
+        if (res.ok || res.type === 'opaque') await cache.put(url, res);
+      } catch (error) {}
+    }
     await self.skipWaiting();
   })());
 });
@@ -68,6 +80,8 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   if (request.mode === 'navigate') {
     event.respondWith(page(request));
+  } else if (request.url === CSS || request.url === SITE) {
+    event.respondWith(shared(request));
   } else if (new URL(request.url).origin === self.location.origin) {
     event.respondWith(asset(request));
   }
@@ -87,6 +101,21 @@ async function page(request) {
   } catch (error) {
     const kept = await cache.match(request, { ignoreSearch: true, ignoreVary: true })
       || await cache.match('./index.html', { ignoreVary: true });
+    if (kept) return kept;
+    throw error;
+  }
+}
+
+// The network first for the shared stylesheet and script, so a changed file
+// shows on the next visit. The stored copy answers when there is no network.
+async function shared(request) {
+  const cache = await caches.open(CACHE);
+  try {
+    const fresh = await fetch(request, { cache: 'no-cache' });
+    if (fresh.ok || fresh.type === 'opaque') await cache.put(request.url, fresh.clone());
+    return fresh;
+  } catch (error) {
+    const kept = await cache.match(request.url, { ignoreVary: true });
     if (kept) return kept;
     throw error;
   }
