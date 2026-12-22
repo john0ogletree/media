@@ -13,7 +13,7 @@ Pictures for [jao.life](https://jao.life), [resume.jao.life](https://resume.jao.
 - `midnight/` — the daily countdown: its install screenshots, plus its share card, favicon and app icons.
 - `frame/` — the Frame text update tool: its install screenshots, plus its share card, favicon and app icons.
 - `video/` — the vanilla video player: its share card, favicon and app icons.
-- `review/` — the review site: its share card, favicon and app icons.
+- `review/` — the review site: its share card, favicon, app icons and the `covers/` folder with cover art for reviews (`covers/avengers-doomsday.jpg`).
 - `privacy/` — the privacy policy: its install screenshots, plus its share card, favicon and app icons.
 - `banner/` — the deadline notice strip: its favicon and app icons.
 - `css/` — the shared stylesheet: its favicon and app icons.
@@ -24,7 +24,7 @@ In light mode, each favicon and app icon shows the black J mark on white. jao.li
 
 Every screenshot shows the live page. The jao.life pictures show its single-column link-in-bio page: the profile header, featured Resume button, search box and stacked link cards. The Frame install screenshots show its text update tool with a sample update in the Night theme, a DAY 1 small label, matching highlight words in the accent colour, and the Instagram and TikTok icons before the footer handle, with the Send a tip card above the deadline banner at the bottom: on a phone, the starter cards, the Story 9:16 preview switch and the preview with the phone context and the 4:5 safe zone; on a desktop screen, the branded header, the studio bar, the starter cards and the editor beside the preview. The share cards, favicons and app icons are static files, and there is no tool to rebuild them. Each site has its own web manifest in its own repo; the app icons and install screenshots live here. The install screenshots show each page on a phone and on a desktop screen, for the install prompt. The media page has its own manifest and a small service worker (`manifest.webmanifest` and `sw.js`), so it can be added to a home screen and opens with no network, pictures included.
 
-The index shows the jao.life and resume.jao.life screenshots, then every share card (including the tip.jao.life and review.jao.life cards), favicon, Video's share card and favicon, and every link card icon. The page loads the shared stylesheet `kernel.css` and the shared helper script `site.js` from css.jao.life. Its footer has an About this site note, an Updated December 21, 2026 date, a Share this page button, links to `jao.life`, the Updates page at `jao.life/updates/` and the privacy policy at `privacy.jao.life`, and the Auto, Light and Dark theme buttons. The theme choice is saved in this browser only (`jao-theme` in local storage) and is never sent anywhere. `404.html` is the shared not-found page, and the service worker keeps the page, the pictures, the shared stylesheet and `site.js` for offline use in the cache `media-page-v30`. The page fills the screen at every width. The screenshot and share card grids show one column on phones and two columns from 700 px wide. The favicon row shows three columns, or one column at 340 px wide and below. The favicon row follows the light or dark setting of the device too. Text and spacing scale from a watch to a wide TV.
+The index shows the jao.life and resume.jao.life screenshots, the review cover, then every share card (including the tip.jao.life and review.jao.life cards), favicon, Video's share card and favicon, and every link card icon. The page loads the shared stylesheet `kernel.css` and the shared helper script `site.js` from css.jao.life. Its footer has an About this site note, an Updated December 21, 2026 date, a Share this page button, links to `jao.life`, the Updates page at `jao.life/updates/` and the privacy policy at `privacy.jao.life`, and the Auto, Light and Dark theme buttons. The theme choice is saved in this browser only (`jao-theme` in local storage) and is never sent anywhere. `404.html` is the shared not-found page, and the service worker keeps the page, the pictures, the shared stylesheet and `site.js` for offline use in the cache `media-page-v31`. The page fills the screen at every width. The screenshot and share card grids show one column on phones and two columns from 700 px wide. The favicon row shows three columns, or one column at 340 px wide and below. The favicon row follows the light or dark setting of the device too. Text and spacing scale from a watch to a wide TV.
 
 ## Icon and card files
 
@@ -46,7 +46,7 @@ The index shows the jao.life and resume.jao.life screenshots, then every share c
 | tip.jao.life | `tip/favicon.svg` | `tip/favicon.ico` | `tip/icon-192.png`, `tip/icon-512.png`, `tip/apple-touch-icon.png` | — |
 | jao.life link cards | `links/gofundme.svg`, `links/chuffed.svg`, `links/github.svg`, `links/facebook.svg`, `links/bluesky.svg`, `links/instagram.svg`, `links/threads.svg`, `links/tiktok.svg`, `links/x.svg`, `links/twitch.svg` | — | — | — |
 
-Each `favicon.ico` is one 32 × 32 image. The app icons are 192 × 192, 512 × 512 and 180 × 180. Each share card is 1200 × 630.
+Each `favicon.ico` is one 32 × 32 image. The app icons are 192 × 192, 512 × 512 and 180 × 180. Each share card is 1200 × 630. The review cover is 1200 × 675.
 
 The `resume/` folder holds the pictures for the resume site.
 
