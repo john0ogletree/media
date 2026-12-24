@@ -2,7 +2,7 @@
 // The page has its styles inside it, so the page and the pictures it shows
 // are the only files it keeps.
 
-const CACHE = 'media-page-v33';
+const CACHE = 'media-page-v34';
 const CSS = 'https://css.jao.life/kernel.css';
 const SITE = 'https://css.jao.life/site.js';
 const FILES = [
@@ -19,7 +19,7 @@ const FILES = [
   './calc/og.png',
   './check/og.png',
   './midnight/og.png',
-  './frame/og.png',
+  './storyline/og.png',
   './video/og.png',
   './review/og.png',
   './review/covers/avengers-doomsday.jpg',
@@ -37,7 +37,7 @@ const FILES = [
   './resume/favicon.svg',
   './calc/favicon.svg',
   './midnight/favicon.svg',
-  './frame/favicon.svg',
+  './storyline/favicon.svg',
   './video/favicon.svg',
   './review/favicon.svg',
   './links/gofundme.svg',
