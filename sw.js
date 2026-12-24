@@ -2,9 +2,9 @@
 // The page has its styles inside it, so the page and the pictures it shows
 // are the only files it keeps.
 
-const CACHE = 'media-page-v34';
+const CACHE = 'media-page-v35';
 const CSS = 'https://css.jao.life/kernel.css';
-const SITE = 'https://css.jao.life/site.js';
+const SITE = 'https://js.jao.life/site.js?v=1';
 const FILES = [
   './',
   './index.html',
