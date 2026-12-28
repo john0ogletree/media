@@ -54,7 +54,7 @@ GitHub, Facebook, Bluesky, Instagram, Threads, TikTok, X, and Twitch show the J 
 
 ## Screenshots and share cards
 
-The jao.life phone pictures show an earlier view of its single-column link page: the profile header, Resume button, search box, and stacked link cards. They do not show the current filter buttons and contact bar.
+The jao.life phone pictures show its single-column link page: the profile header, work-in-progress note, Resume button, contact bar, filter buttons, and stacked link cards.
 The Storyline install screenshots show its text update tool with a sample update in the Night theme, a `DAY 1` small label, matching highlight words in the accent colour, and the Instagram and TikTok icons before the footer username (handle). They also show the Send a tip card above the deadline banner.
 The share cards, tab icons, and home-screen icons are plain files that do not change. There is no tool to rebuild them.
 
