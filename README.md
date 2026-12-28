@@ -54,15 +54,14 @@ GitHub, Facebook, Bluesky, Instagram, Threads, TikTok, X, and Twitch show the J 
 
 ## Screenshots and share cards
 
-Every screenshot shows the live page.
-The jao.life pictures show its single-column link page: the profile header, Resume button, search box, and stacked link cards.
+The jao.life phone pictures show an earlier view of its single-column link page: the profile header, Resume button, search box, and stacked link cards. They do not show the current filter buttons and contact bar.
 The Storyline install screenshots show its text update tool with a sample update in the Night theme, a `DAY 1` small label, matching highlight words in the accent colour, and the Instagram and TikTok icons before the footer username (handle). They also show the Send a tip card above the deadline banner.
 The share cards, tab icons, and home-screen icons are plain files that do not change. There is no tool to rebuild them.
 
 Each site has its own web manifest in its own repo. The home-screen icons and install screenshots live here.
 The media page has its own web manifest and a small service worker (`manifest.webmanifest` and `sw.js`), so it can be added to a home screen and opens with no network, pictures included.
 
-The media home page shows the jao.life and resume screenshots, the review covers, then every share card, tab icon, Video's share card and tab icon, and every link card icon.
+The media home page shows the jao.life and resume screenshots, the review covers, then every share card, every tab icon, and every link card icon.
 It loads the shared style sheet from `css.jao.life` and the shared helper script `site.js?v=1` from `js.jao.life`.
 Its footer has an About this site note, an Updated December 23, 2026 date, a **Share this page** button, links to `jao.life`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
 The theme choice is saved in this browser only, in local storage under `jao-theme`, and is never sent anywhere.
