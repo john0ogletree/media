@@ -31,6 +31,7 @@
   <link rel="stylesheet" href="https://css.jao.life/kernel.css" />
   <script src="https://js.jao.life/site.js?v=2"></script>
   <style>
+  @layer base {
     :root { color-scheme:light dark; --bg:#fbfbfa; --text:#17171a; --muted:#5c5c66; --line:#e4e4e8; --card:#ffffff; --link:#1f5f4b; --accent:#1f5f4b; --surface:var(--card); }
     @media (prefers-color-scheme: dark) {
       :root { --bg:#0a0a0a; --text:#ededed; --muted:#8f8f99; --line:#262626; --card:#141414; --link:#7fd0b0; --accent:#7fd0b0; --surface:var(--card); }
@@ -69,6 +70,7 @@
     @media (prefers-reduced-motion: reduce) {
       .grid a { transition:none; }
     }
+  }
   </style>
 </head>
 <body>
