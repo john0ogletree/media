@@ -1,9 +1,10 @@
 // Keeps the pictures page and the pictures on it so it opens with no network.
-// The page has its styles inside it, so the page and the pictures it shows
-// are the only files it keeps.
+// The page loads its style sheets from css.jao.life, so the worker keeps them
+// with the page and the pictures it shows.
 
-const CACHE = 'media-page-v37';
+const CACHE = 'media-page-v38';
 const CSS = 'https://css.jao.life/kernel.css';
+const MEDIA_CSS = 'https://css.jao.life/media.css';
 const SITE = 'https://js.jao.life/site.js?v=1';
 const FILES = [
   './',
@@ -59,7 +60,7 @@ self.addEventListener('install', (event) => {
     // Keep the shared stylesheet and script too, so the page keeps its look
     // and its footer theme switch offline. A failure here does not stop the
     // page cache.
-    for (const url of [CSS, SITE]) {
+    for (const url of [CSS, MEDIA_CSS, SITE]) {
       try {
         const res = await fetch(url, { mode: 'no-cors', cache: 'no-cache' });
         if (res.ok || res.type === 'opaque') await cache.put(url, res);
@@ -84,7 +85,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   if (request.mode === 'navigate') {
     event.respondWith(page(request));
-  } else if (request.url === CSS || request.url === SITE) {
+  } else if (request.url === CSS || request.url === MEDIA_CSS || request.url === SITE) {
     event.respondWith(shared(request));
   } else if (new URL(request.url).origin === self.location.origin) {
     event.respondWith(asset(request));
