@@ -1,11 +1,11 @@
 # Pictures for jao.life
 
-Pictures and share cards for the jao.life sites, served at [media.jao.life](https://media.jao.life). Icons live in the `icon` repo at [icon.jao.life](https://icon.jao.life).
+Pictures and share cards for the jao.life sites, served at [john0ogletree.github.io/media](https://john0ogletree.github.io/media). Icons live in the `icon` repo at [john0ogletree.github.io/icon](https://john0ogletree.github.io/icon).
 
 ## In plain words
 
 This repo keeps the pictures for the jao.life family of sites in one place.
-A **share card** is the picture that other sites show when a link is shared. An **install screenshot** is a picture of the page shown in the install prompt. The **install prompt** is the question a device shows when you choose to add a page to the home screen. **Tab icons** and **home-screen icons** are in the `icon` repo at `icon.jao.life`.
+A **share card** is the picture that other sites show when a link is shared. An **install screenshot** is a picture of the page shown in the install prompt. The **install prompt** is the question a device shows when you choose to add a page to the home screen. **Tab icons** and **home-screen icons** are in the `icon` repo at `john0ogletree.github.io/icon`.
 
 ## Words used here
 
@@ -18,7 +18,7 @@ A **share card** is the picture that other sites show when a link is shared. An 
 
 ## What is here
 
-The files in the main folder are for media.jao.life itself:
+The files in the main folder are for john0ogletree.github.io/media itself:
 
 - `og.png` — the share card.
 - `screenshot-phone.png`, `screenshot-wide.png` — the install screenshots.
@@ -32,7 +32,7 @@ The folders hold pictures for the other sites:
 - `review/` — share card and the `covers/` folder with cover art for reviews (`covers/avengers-doomsday.jpg` and `covers/frasier.jpg`).
 - `tip/` — share card.
 
-The tab icons, home-screen icons, and link card icons that used to be here moved to `icon.jao.life`. The site pages now load icons from `icon.jao.life` and share cards and pictures from `media.jao.life`.
+The tab icons, home-screen icons, and link card icons that used to be here moved to `john0ogletree.github.io/icon`. The site pages now load icons from `john0ogletree.github.io/icon` and share cards and pictures from `john0ogletree.github.io/media`.
 
 ## Screenshots and share cards
 
@@ -44,11 +44,11 @@ Each site has its own web manifest in its own repo. The install screenshots live
 The media page has its own web manifest and a small service worker (`manifest.webmanifest` and `sw.js`), so it can be added to a home screen and opens with no network, pictures included.
 
 The media home page shows the jao.life and resume screenshots, the review covers, then every share card.
-It loads the style sheets `kernel.css` and `media.css` from `css.jao.life` and the shared helper script `site.js?v=1` from `js.jao.life`.
+It loads the style sheets `kernel.css` and `media.css` from `john0ogletree.github.io/css` and the shared helper script `site.js?v=1` from `john0ogletree.github.io/js`.
 Its footer has an About this site note, an Updated December 23, 2026 date, a **Share this page** button, links to `jao.life`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
 The theme choice is saved in this browser only, in local storage under `jao-theme`, and is never sent anywhere.
 
-`404.html` is the shared not-found page. The service worker keeps the page, the pictures, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v41`.
+`404.html` is the shared not-found page. The service worker keeps the page, the pictures, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v42`.
 The page fills the screen at every width. The rows of screenshots and share cards show two pictures across at every width. The row of review covers shows two pictures across at every width. Text and spacing scale from a watch to a wide TV.
 
 ## File names and sizes
