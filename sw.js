@@ -2,32 +2,32 @@
 // The page loads its style sheets from john0ogletree.github.io/css, so the worker keeps them
 // with the page and the pictures it shows.
 
-const CACHE = 'media-page-v43';
+const CACHE = 'media-page-v44';
 const CSS = 'https://john0ogletree.github.io/css/kernel.css';
 const MEDIA_CSS = 'https://john0ogletree.github.io/css/media.css';
 const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';
 const FILES = [
   './',
   './index.html',
-  './jao/phones-android.png',
-  './jao/phones.png',
-  './resume/phones-android.png',
-  './resume/phones.png',
-  './resume/print-a4.png',
-  './resume/print-head.png',
-  './jao/og.png',
-  './resume/og.png',
-  './calc/og.png',
-  './check/og.png',
-  './midnight/og.png',
-  './storyline/og.png',
-  './video/og.png',
-  './review/og.png',
-  './review/covers/avengers-doomsday.jpg',
-  './review/covers/frasier.jpg',
-  './privacy/og.png',
-  './tip/og.png',
-  './og.png',
+  'https://john0ogletree.github.io/jao-phones-android/phones-android.png',
+  'https://john0ogletree.github.io/jao-phones/phones.png',
+  'https://john0ogletree.github.io/resume-phones-android/phones-android.png',
+  'https://john0ogletree.github.io/resume-phones/phones.png',
+  'https://john0ogletree.github.io/resume-print-a4/print-a4.png',
+  'https://john0ogletree.github.io/resume-print-head/print-head.png',
+  'https://john0ogletree.github.io/jao-og/og.png',
+  'https://john0ogletree.github.io/resume-og/og.png',
+  'https://john0ogletree.github.io/calc-og/og.png',
+  'https://john0ogletree.github.io/check-og/og.png',
+  'https://john0ogletree.github.io/midnight-og/og.png',
+  'https://john0ogletree.github.io/storyline-og/og.png',
+  'https://john0ogletree.github.io/video-og/og.png',
+  'https://john0ogletree.github.io/review-og/og.png',
+  'https://john0ogletree.github.io/review-avengers-doomsday/avengers-doomsday.jpg',
+  'https://john0ogletree.github.io/review-frasier/frasier.jpg',
+  'https://john0ogletree.github.io/privacy-og/og.png',
+  'https://john0ogletree.github.io/tip-og/og.png',
+  'https://john0ogletree.github.io/og/og.png',
 ];
 
 self.addEventListener('install', (event) => {

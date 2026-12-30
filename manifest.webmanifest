@@ -23,14 +23,14 @@
   ],
   "screenshots": [
     {
-      "src": "https://john0ogletree.github.io/media/screenshot-phone.png",
+      "src": "https://john0ogletree.github.io/screenshot-phone/screenshot-phone.png",
       "sizes": "780x1688",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "The pictures gallery on a phone"
     },
     {
-      "src": "https://john0ogletree.github.io/media/screenshot-wide.png",
+      "src": "https://john0ogletree.github.io/screenshot-wide/screenshot-wide.png",
       "sizes": "1280x800",
       "type": "image/png",
       "form_factor": "wide",

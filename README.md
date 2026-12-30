@@ -1,10 +1,10 @@
 # Pictures for john0ogletree.github.io
 
-Pictures and share cards for the john0ogletree.github.io sites, served at [john0ogletree.github.io/media](https://john0ogletree.github.io/media). Icons live in the `icon` repo at [john0ogletree.github.io/icon](https://john0ogletree.github.io/icon).
+Pictures and share cards for the john0ogletree.github.io sites. This repo holds the Pictures page at [john0ogletree.github.io/media](https://john0ogletree.github.io/media). Each picture is now in its own single-file repo under `john0ogletree.github.io/<repo>/<file>`. Icons live in the `icon` repo at [john0ogletree.github.io/icon](https://john0ogletree.github.io/icon).
 
 ## In plain words
 
-This repo keeps the pictures for the john0ogletree.github.io family of sites in one place.
+This repo keeps the gallery page for the pictures of the john0ogletree.github.io family of sites. Each picture lives in a separate repo with one file at its root.
 A **share card** is the picture that other sites show when a link is shared. An **install screenshot** is a picture of the page shown in the install prompt. The **install prompt** is the question a device shows when you choose to add a page to the home screen. **Tab icons** and **home-screen icons** are in the `icon` repo at `john0ogletree.github.io/icon`.
 
 ## Words used here
@@ -18,21 +18,20 @@ A **share card** is the picture that other sites show when a link is shared. An 
 
 ## What is here
 
-The files in the main folder are for john0ogletree.github.io/media itself:
+This repo holds the gallery page and its support files: `index.html`, `manifest.webmanifest`, `sw.js`, `404.html`, and this README. The image files moved out of this repo.
 
-- `og.png` — the share card.
-- `screenshot-phone.png`, `screenshot-wide.png` — the install screenshots.
+Each picture is in its own single-file repo. The repo name joins the old folder name and the file name without its extension, except for the review covers, which use `review-<cover name>`, and the top-level pictures, which use the file name alone. The file keeps its original name at the repo root, and its address is `https://john0ogletree.github.io/<repo>/<file>`.
 
-The folders hold pictures for the other sites:
+Examples:
 
-- `jao/` — the link page: two phone strips (pictures of the page on several phones), install screenshots, and share card.
-- `resume/` — the resume: two phone strips, two print shots, install screenshots, and share card.
-- `calc/`, `check/`, `midnight/`, `storyline/`, `privacy/` — install screenshots and share card.
-- `video/` — share card.
-- `review/` — share card and the `covers/` folder with cover art for reviews (`covers/avengers-doomsday.jpg` and `covers/frasier.jpg`).
-- `tip/` — share card.
+- `jao-og` holds `og.png`, `jao-phones` holds `phones.png`, and `jao-screenshot-phone` holds `screenshot-phone.png`.
+- `resume-print-a4` holds `print-a4.png`.
+- `review-avengers-doomsday` holds `avengers-doomsday.jpg`, and `review-frasier` holds `frasier.jpg`.
+- `og` holds `og.png`, `screenshot-phone` holds `screenshot-phone.png`, and `screenshot-wide` holds `screenshot-wide.png`.
 
-The tab icons, home-screen icons, and link card icons that used to be here moved to `john0ogletree.github.io/icon`. The site pages now load icons from `john0ogletree.github.io/icon` and share cards and pictures from `john0ogletree.github.io/media`.
+The 35 single-image repos are: `calc-og`, `calc-screenshot-phone`, `calc-screenshot-wide`, `check-og`, `check-screenshot-phone`, `check-screenshot-wide`, `jao-og`, `jao-phones`, `jao-phones-android`, `jao-screenshot-phone`, `jao-screenshot-wide`, `midnight-og`, `midnight-screenshot-phone`, `midnight-screenshot-wide`, `og`, `privacy-og`, `privacy-screenshot-phone`, `privacy-screenshot-wide`, `resume-og`, `resume-phones`, `resume-phones-android`, `resume-print-a4`, `resume-print-head`, `resume-screenshot-phone`, `resume-screenshot-wide`, `review-avengers-doomsday`, `review-frasier`, `review-og`, `screenshot-phone`, `screenshot-wide`, `storyline-og`, `storyline-screenshot-phone`, `storyline-screenshot-wide`, `tip-og`, and `video-og`.
+
+The tab icons, home-screen icons, and link card icons that used to be here moved to `john0ogletree.github.io/icon`. The site pages now load icons from `john0ogletree.github.io/icon`, and share cards, install screenshots, and other pictures from their single-image repos under `john0ogletree.github.io`.
 
 ## Screenshots and share cards
 
@@ -40,27 +39,27 @@ The john0ogletree.github.io/Link-in-bio phone pictures show its single-column li
 The Storyline install screenshots show its text update tool with a sample update in the Night theme, a `DAY 1` small label, matching highlight words in the accent colour, and the Instagram and TikTok icons before the footer username (handle). They also show the Send a tip card above the deadline banner.
 The share cards are plain files that do not change. There is no tool to rebuild them.
 
-Each site has its own web manifest in its own repo. The install screenshots live here, and the home-screen icons live in the `icon` repo.
+Each site has its own web manifest in its own repo. The install screenshots live in the single-image repos, and the home-screen icons live in the `icon` repo.
 The media page has its own web manifest and a small service worker (`manifest.webmanifest` and `sw.js`), so it can be added to a home screen and opens with no network, pictures included.
 
 The media home page shows the john0ogletree.github.io/Link-in-bio and john0ogletree.github.io/resume screenshots, the review covers, then every share card.
 It loads the style sheets `kernel.css` and `media.css` from `john0ogletree.github.io/css` and the shared helper script `site.js?v=1` from `john0ogletree.github.io/js`.
-Its footer has an About this site note, an Updated December 23, 2026 date, a **Share this page** button, links to `john0ogletree.github.io/Link-in-bio`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
+Its footer has an About this site note, an Updated December 30, 2026 date, a **Share this page** button, links to `john0ogletree.github.io/Link-in-bio`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
 The theme choice is saved in this browser only, in local storage under `jao-theme`, and is never sent anywhere.
 
-`404.html` is the shared not-found page. The service worker keeps the page, the pictures, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v43`.
+`404.html` is the shared not-found page. The service worker keeps the page, the pictures from the single-image repos, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v44`.
 The page fills the screen at every width. The rows of screenshots and share cards show two pictures across at every width. The row of review covers shows two pictures across at every width. Text and spacing scale from a watch to a wide TV.
 
 ## File names and sizes
 
-Each site folder holds pictures named by use:
+Each single-image repo holds one picture named by use:
 
 - `og.png` — the share card at 1200 × 630.
 - `screenshot-phone.png`, `screenshot-wide.png` — install screenshots.
 - `phones.png`, `phones-android.png` — phone strips for the john0ogletree.github.io/Link-in-bio and john0ogletree.github.io/resume pages.
 - `print-a4.png`, `print-head.png` — print views for the resume page.
-- `covers/*.jpg` — review cover art at 1200 × 675.
+- `avengers-doomsday.jpg`, `frasier.jpg` — review cover art at 1200 × 675, in the `review-avengers-doomsday` and `review-frasier` repos.
 
-Exceptions: the top-level media files use the same names without a folder. `video/` has no install screenshots. `review/` has cover images at 1200 × 675 in its `covers/` folder.
+Exceptions: the top-level pictures use the same names in repos named after the file without its extension. `video-og` has the share card only. The review covers keep their own names in `review-avengers-doomsday` and `review-frasier`.
 
 The sites have no build step and no ready-made code packages.
