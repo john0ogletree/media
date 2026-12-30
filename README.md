@@ -66,7 +66,7 @@ It loads the style sheets `kernel.css` and `media.css` from `css.jao.life` and t
 Its footer has an About this site note, an Updated December 23, 2026 date, a **Share this page** button, links to `jao.life`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
 The theme choice is saved in this browser only, in local storage under `jao-theme`, and is never sent anywhere.
 
-`404.html` is the shared not-found page. The service worker keeps the page, the pictures, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v38`.
+`404.html` is the shared not-found page. The service worker keeps the page, the pictures, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v39`.
 The page fills the screen at every width. The rows of screenshots and share cards show two pictures across at every width. The row of tab icons shows three pictures across at every width and follows the light or dark setting of the device. Text and spacing scale from a watch to a wide TV.
 
 ## File names and sizes
