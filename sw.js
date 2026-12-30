@@ -2,7 +2,7 @@
 // The page loads its style sheets from css.jao.life, so the worker keeps them
 // with the page and the pictures it shows.
 
-const CACHE = 'media-page-v42';
+const CACHE = 'media-page-v43';
 const CSS = 'https://john0ogletree.github.io/css/kernel.css';
 const MEDIA_CSS = 'https://john0ogletree.github.io/css/media.css';
 const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';

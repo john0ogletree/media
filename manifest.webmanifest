@@ -1,7 +1,7 @@
 {
-  "name": "Pictures — jao.life",
+  "name": "Pictures — john0ogletree.github.io/media",
   "short_name": "Pictures",
-  "description": "Screenshots of jao.life and resume.jao.life, plus review covers and share cards for all the sites.",
+  "description": "Screenshots of john0ogletree.github.io/Link-in-bio and john0ogletree.github.io/resume, plus review covers and share cards for all the sites.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
