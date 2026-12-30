@@ -29,9 +29,8 @@
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="apple-touch-icon" href="https://media.jao.life/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://css.jao.life/kernel.css" />
-  <script src="https://js.jao.life/site.js?v=2"></script>
+  <script src="https://js.jao.life/site.js?v=1"></script>
   <style>
-  @layer base {
     :root { color-scheme:light dark; --bg:#fbfbfa; --text:#17171a; --muted:#5c5c66; --line:#e4e4e8; --card:#ffffff; --link:#1f5f4b; --accent:#1f5f4b; --surface:var(--card); }
     @media (prefers-color-scheme: dark) {
       :root { --bg:#0a0a0a; --text:#ededed; --muted:#8f8f99; --line:#262626; --card:#141414; --link:#7fd0b0; --accent:#7fd0b0; --surface:var(--card); }
@@ -70,7 +69,17 @@
     @media (prefers-reduced-motion: reduce) {
       .grid a { transition:none; }
     }
-  }
+    /* The page resets every margin and sets its own link colour above, so the
+       shared footer keeps its spacing and muted colour here. */
+    .site-foot { margin-top:calc(19.92px + 1.046vw); padding:10px 0 14px; border-top:1px solid var(--line); color:var(--muted); font-size:max(12px, calc(11.18px + 0.209vw)); line-height:1.5; text-align:center; }
+    .site-foot p { margin:6px auto; max-width:62ch; }
+    .site-foot a { color:var(--muted); }
+    .site-foot a:hover { color:var(--text); }
+    .site-foot .foot-links a { padding:0 10px; }
+    .foot-actions { margin:6px auto; }
+    .site-btn { padding:0 14px; }
+    .theme-switch { margin:6px auto 0; }
+    .theme-switch button { padding:0 12px; }
   </style>
 </head>
 <body>
@@ -139,11 +148,11 @@
         <a href="links/x.svg"><img src="links/x.svg" width="32" height="32" alt="Link card icon for X: the J ring around the X mark" loading="lazy"><span>x.com</span></a>
         <a href="links/twitch.svg"><img src="links/twitch.svg" width="32" height="32" alt="Link card icon for Twitch: the J ring around the chat mark" loading="lazy"><span>twitch.tv</span></a>
     </div>
-    <footer class="w-full max-w-100pct mx-auto pt-10px px-0 pb-14px border-t-hairline text-secondary-soft text-max-12px-calc-11-4px-0-14vw leading-1-5 text-center print:display-none mt-calc-19-92px-1-046vw text-max-12px-calc-11-18px-0-209vw" data-site-foot>
-      <p class="my-6px mx-auto max-w-62ch">About this site: screenshots and pictures for jao.life and its sites. No cookies, no accounts, no tracking. Your theme choice is saved in this browser only.</p>
-      <p class="my-6px mx-auto max-w-62ch">Updated December 23, 2026.</p>
-      <div class="flex flex-wrap items-center justify-center gap-8px my-6px mx-auto"><button type="button" class="inline-flex items-center justify-center gap-6px min-h-44px min-w-44px px-14px py-0 border-1px-solid-hairline rounded-10px bg-panel-soft text-primary-soft font-inherit text-max-12px-calc-11-4px-0-14vw leading-1-2 text-center no-underline cursor-pointer transition-border-bg-color-0-15s-ease hover-border-accent-soft active-transform-scale-0-98 data-copied-true-border-accent-soft data-shared-true-border-accent-soft focus-visible-outline-accent-2 motion-reduce:transition-none-2 motion-reduce:active-transform-none" data-share><span data-action-label>Share this page</span></button></div>
-      <nav class="flex flex-wrap items-center justify-center gap-x-2px" aria-label="Site links"><a class="inline-flex items-center justify-center min-h-44px px-10px rounded-8px color-inherit underline underline-offset-18em hover-color-text-primary-soft" href="https://jao.life/">jao.life</a> <a class="inline-flex items-center justify-center min-h-44px px-10px rounded-8px color-inherit underline underline-offset-18em hover-color-text-primary-soft" href="https://updates.jao.life/">Updates</a> <a class="inline-flex items-center justify-center min-h-44px px-10px rounded-8px color-inherit underline underline-offset-18em hover-color-text-primary-soft" href="https://privacy.jao.life/">Privacy policy</a></nav>
+    <footer class="site-foot">
+      <p>About this site: screenshots and pictures for jao.life and its sites. No cookies, no accounts, no tracking. Your theme choice is saved in this browser only.</p>
+      <p>Updated December 23, 2026.</p>
+      <div class="foot-actions"><button type="button" class="site-btn" data-share><span class="action-label">Share this page</span></button></div>
+      <nav class="foot-links" aria-label="Site links"><a href="https://jao.life/">jao.life</a> <a href="https://updates.jao.life/">Updates</a> <a href="https://privacy.jao.life/">Privacy policy</a></nav>
     </footer>
   </main>
   <script>
