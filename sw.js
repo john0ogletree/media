@@ -1,5 +1,5 @@
 // Keeps the pictures page and the pictures on it so it opens with no network.
-// The page loads its style sheets from css.jao.life, so the worker keeps them
+// The page loads its style sheets from john0ogletree.github.io/css, so the worker keeps them
 // with the page and the pictures it shows.
 
 const CACHE = 'media-page-v43';
