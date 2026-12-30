@@ -2,7 +2,7 @@
 // The page loads its style sheets from css.jao.life, so the worker keeps them
 // with the page and the pictures it shows.
 
-const CACHE = 'media-page-v40';
+const CACHE = 'media-page-v41';
 const CSS = 'https://css.jao.life/kernel.css';
 const MEDIA_CSS = 'https://css.jao.life/media.css';
 const SITE = 'https://js.jao.life/site.js?v=1';
@@ -28,29 +28,6 @@ const FILES = [
   './privacy/og.png',
   './tip/og.png',
   './og.png',
-  './favicon.svg',
-  './jao/favicon.svg',
-  './tip/favicon.svg',
-  './banner/favicon.svg',
-  './css/favicon.svg',
-  './check/favicon.svg',
-  './privacy/favicon.svg',
-  './resume/favicon.svg',
-  './calc/favicon.svg',
-  './midnight/favicon.svg',
-  './storyline/favicon.svg',
-  './video/favicon.svg',
-  './review/favicon.svg',
-  './links/gofundme.svg',
-  './links/chuffed.svg',
-  './links/github.svg',
-  './links/bluesky.svg',
-  './links/facebook.svg',
-  './links/instagram.svg',
-  './links/threads.svg',
-  './links/tiktok.svg',
-  './links/x.svg',
-  './links/twitch.svg'
 ];
 
 self.addEventListener('install', (event) => {
