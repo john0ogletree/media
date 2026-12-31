@@ -49,7 +49,7 @@ It loads the style sheets `kernel.css` and `media.css` from `john0ogletree.githu
 Its footer has an About this site note, an Updated December 31, 2026 date, a **Share this page** button, links to `john0ogletree.github.io/Link-in-bio`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
 The theme choice is saved in this browser only, in local storage under `jao-theme`, and is never sent anywhere.
 
-`404.html` is the shared not-found page. The service worker keeps the page, the pictures from the single-image repos, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v47`.
+`404.html` is the shared not-found page. The service worker keeps the page, the pictures from the single-image repos, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v48`.
 The page fills the screen at every width. The rows of screenshots and share cards show two pictures across at every width. The row of review covers shows two pictures across at every width. Text and spacing scale from a watch to a wide TV.
 
 ## File names and sizes
