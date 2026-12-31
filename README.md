@@ -37,6 +37,7 @@ The tab icons, home-screen icons, and link card icons that used to be here moved
 
 The john0ogletree.github.io/Link-in-bio phone pictures show its full-width single-column link page: the profile header, work-in-progress note, Resume button, contact bar, filter buttons with the Pictures chip, and stacked link cards.
 The Link-in-bio, Calculator, Midnight and Storyline install screenshots show the full-width pages after the column caps came off on December 31, 2026.
+The Origin Checker and Privacy Policy install screenshots were redrawn from the live full-width pages on December 31, 2026.
 The Minesweeper install screenshots show a Beginner board in play: a flagged cell, the timer, the mine counter, the level buttons, and the game line.
 The Storyline install screenshots show its text update tool: the Words editor beside the Story 9:16 preview with the 4:5 safe zone and the starter cards. They also show the Send a tip card above the deadline banner.
 The share cards are plain files that do not change. There is no tool to rebuild them.
