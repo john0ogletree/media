@@ -29,7 +29,7 @@ Examples:
 - `review-avengers-doomsday` holds `avengers-doomsday.jpg`, and `review-frasier` holds `frasier.jpg`.
 - `og` holds `og.png`, `screenshot-phone` holds `screenshot-phone.png`, and `screenshot-wide` holds `screenshot-wide.png`.
 
-The 35 single-image repos are: `calc-og`, `calc-screenshot-phone`, `calc-screenshot-wide`, `check-og`, `check-screenshot-phone`, `check-screenshot-wide`, `jao-og`, `jao-phones`, `jao-phones-android`, `jao-screenshot-phone`, `jao-screenshot-wide`, `midnight-og`, `midnight-screenshot-phone`, `midnight-screenshot-wide`, `og`, `privacy-og`, `privacy-screenshot-phone`, `privacy-screenshot-wide`, `resume-og`, `resume-phones`, `resume-phones-android`, `resume-print-a4`, `resume-print-head`, `resume-screenshot-phone`, `resume-screenshot-wide`, `review-avengers-doomsday`, `review-frasier`, `review-og`, `screenshot-phone`, `screenshot-wide`, `storyline-og`, `storyline-screenshot-phone`, `storyline-screenshot-wide`, `tip-og`, and `video-og`.
+The 36 single-image repos are: `calc-og`, `calc-screenshot-phone`, `calc-screenshot-wide`, `check-og`, `check-screenshot-phone`, `check-screenshot-wide`, `jao-og`, `jao-phones`, `jao-phones-android`, `jao-screenshot-phone`, `jao-screenshot-wide`, `midnight-og`, `midnight-screenshot-phone`, `midnight-screenshot-wide`, `minesweeper-og`, `og`, `privacy-og`, `privacy-screenshot-phone`, `privacy-screenshot-wide`, `resume-og`, `resume-phones`, `resume-phones-android`, `resume-print-a4`, `resume-print-head`, `resume-screenshot-phone`, `resume-screenshot-wide`, `review-avengers-doomsday`, `review-frasier`, `review-og`, `screenshot-phone`, `screenshot-wide`, `storyline-og`, `storyline-screenshot-phone`, `storyline-screenshot-wide`, `tip-og`, and `video-og`.
 
 The tab icons, home-screen icons, and link card icons that used to be here moved to `john0ogletree.github.io/icon`. The site pages now load icons from `john0ogletree.github.io/icon`, and share cards, install screenshots, and other pictures from their single-image repos under `john0ogletree.github.io`.
 
@@ -48,7 +48,7 @@ It loads the style sheets `kernel.css` and `media.css` from `john0ogletree.githu
 Its footer has an About this site note, an Updated December 31, 2026 date, a **Share this page** button, links to `john0ogletree.github.io/Link-in-bio`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
 The theme choice is saved in this browser only, in local storage under `jao-theme`, and is never sent anywhere.
 
-`404.html` is the shared not-found page. The service worker keeps the page, the pictures from the single-image repos, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v45`.
+`404.html` is the shared not-found page. The service worker keeps the page, the pictures from the single-image repos, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v46`.
 The page fills the screen at every width. The rows of screenshots and share cards show two pictures across at every width. The row of review covers shows two pictures across at every width. Text and spacing scale from a watch to a wide TV.
 
 ## File names and sizes

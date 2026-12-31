@@ -2,7 +2,7 @@
 // The page loads its style sheets from john0ogletree.github.io/css, so the worker keeps them
 // with the page and the pictures it shows.
 
-const CACHE = 'media-page-v45';
+const CACHE = 'media-page-v46';
 const CSS = 'https://john0ogletree.github.io/css/kernel.css';
 const MEDIA_CSS = 'https://john0ogletree.github.io/css/media.css';
 const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';
@@ -26,6 +26,7 @@ const FILES = [
   'https://john0ogletree.github.io/review-avengers-doomsday/avengers-doomsday.jpg',
   'https://john0ogletree.github.io/review-frasier/frasier.jpg',
   'https://john0ogletree.github.io/privacy-og/og.png',
+  'https://john0ogletree.github.io/minesweeper-og/og.png',
   'https://john0ogletree.github.io/tip-og/og.png',
   'https://john0ogletree.github.io/og/og.png',
 ];
