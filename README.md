@@ -29,7 +29,7 @@ Examples:
 - `review-avengers-doomsday` holds `avengers-doomsday.jpg`, and `review-frasier` holds `frasier.jpg`.
 - `og` holds `og.png`, `screenshot-phone` holds `screenshot-phone.png`, and `screenshot-wide` holds `screenshot-wide.png`.
 
-The 38 single-image repos are: `calc-og`, `calc-screenshot-phone`, `calc-screenshot-wide`, `check-og`, `check-screenshot-phone`, `check-screenshot-wide`, `jao-og`, `jao-phones`, `jao-phones-android`, `jao-screenshot-phone`, `jao-screenshot-wide`, `midnight-og`, `midnight-screenshot-phone`, `midnight-screenshot-wide`, `minesweeper-og`, `minesweeper-screenshot-phone`, `minesweeper-screenshot-wide`, `og`, `privacy-og`, `privacy-screenshot-phone`, `privacy-screenshot-wide`, `resume-og`, `resume-phones`, `resume-phones-android`, `resume-print-a4`, `resume-print-head`, `resume-screenshot-phone`, `resume-screenshot-wide`, `review-avengers-doomsday`, `review-frasier`, `review-og`, `screenshot-phone`, `screenshot-wide`, `storyline-og`, `storyline-screenshot-phone`, `storyline-screenshot-wide`, `tip-og`, and `video-og`.
+The 41 single-image repos are: `calc-og`, `calc-screenshot-phone`, `calc-screenshot-wide`, `check-og`, `check-screenshot-phone`, `check-screenshot-wide`, `jao-og`, `jao-phones`, `jao-phones-android`, `jao-screenshot-phone`, `jao-screenshot-wide`, `midnight-og`, `midnight-screenshot-phone`, `midnight-screenshot-wide`, `minesweeper-og`, `minesweeper-screenshot-phone`, `minesweeper-screenshot-wide`, `snake-og`, `snake-screenshot-phone`, `snake-screenshot-wide`, `og`, `privacy-og`, `privacy-screenshot-phone`, `privacy-screenshot-wide`, `resume-og`, `resume-phones`, `resume-phones-android`, `resume-print-a4`, `resume-print-head`, `resume-screenshot-phone`, `resume-screenshot-wide`, `review-avengers-doomsday`, `review-frasier`, `review-og`, `screenshot-phone`, `screenshot-wide`, `storyline-og`, `storyline-screenshot-phone`, `storyline-screenshot-wide`, `tip-og`, and `video-og`.
 
 The tab icons, home-screen icons, and link card icons that used to be here moved to `john0ogletree.github.io/icon`. The site pages now load icons from `john0ogletree.github.io/icon`, and share cards, install screenshots, and other pictures from their single-image repos under `john0ogletree.github.io`.
 
@@ -39,18 +39,19 @@ The john0ogletree.github.io/Link-in-bio phone pictures show its full-width singl
 The Link-in-bio, Calculator, Midnight and Storyline install screenshots show the full-width pages after the column caps came off on December 31, 2026.
 The Origin Checker and Privacy Policy install screenshots were redrawn from the live full-width pages on December 31, 2026.
 The Minesweeper install screenshots show a Beginner board in play: a flagged cell, the timer, the mine counter, the level buttons, and the game line.
+The Snake install screenshots show the game in play: a snake of 6 cells, a score of 3, a best score of 12, the red food, and the direction buttons.
 The Storyline install screenshots show its text update tool: the Words editor beside the Story 9:16 preview with the 4:5 safe zone and the starter cards. They also show the Send a tip card above the deadline banner.
 The share cards are plain files that do not change. There is no tool to rebuild them.
 
 Each site has its own web manifest in its own repo. The install screenshots live in the single-image repos, and the home-screen icons live in the `icon` repo.
 The media page has its own web manifest and a small service worker (`manifest.webmanifest` and `sw.js`), so it can be added to a home screen and opens with no network, pictures included.
 
-The media home page shows the john0ogletree.github.io/Link-in-bio and john0ogletree.github.io/resume screenshots, the review covers, the Minesweeper screenshots, then every share card.
+The media home page shows the john0ogletree.github.io/Link-in-bio and john0ogletree.github.io/resume screenshots, the review covers, the Minesweeper screenshots, the Snake screenshots, then every share card.
 It loads the style sheets `kernel.css` and `media.css` from `john0ogletree.github.io/css` and the shared helper script `site.js?v=1` from `john0ogletree.github.io/js`.
 Its footer has an About this site note, an Updated December 31, 2026 date, a **Share this page** button, links to `john0ogletree.github.io/Link-in-bio`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
 The theme choice is saved in this browser only, in local storage under `jao-theme`, and is never sent anywhere.
 
-`404.html` is the shared not-found page. The service worker keeps the page, the pictures from the single-image repos, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v48`.
+`404.html` is the shared not-found page. The service worker keeps the page, the pictures from the single-image repos, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v49`.
 The page fills the screen at every width. The rows of screenshots and share cards show two pictures across at every width. The row of review covers shows two pictures across at every width. Text and spacing scale from a watch to a wide TV.
 
 ## File names and sizes
