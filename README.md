@@ -52,7 +52,7 @@ It loads the style sheets `kernel.css` and `media.css` from `john0ogletree.githu
 Its footer has an About this site note, an Updated January 1, 2027 date, a **Share this page** button, links to `john0ogletree.github.io/Link-in-bio`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
 The theme choice is saved in this browser only, in local storage under `jao-theme`, and is never sent anywhere.
 
-`404.html` is the shared not-found page. The service worker keeps the page, the pictures from the single-image repos, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v52`.
+`404.html` is the shared not-found page. The service worker keeps the page, the pictures from the single-image repos, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v53`.
 The page fills the screen at every width. The rows of screenshots and share cards show two pictures across at every width. The row of review covers shows two pictures across at every width. Text and spacing scale from a watch to a wide TV.
 
 ## File names and sizes
@@ -65,6 +65,6 @@ Each single-image repo holds one picture named by use:
 - `print-a4.png`, `print-head.png` — print views for the resume page.
 - `avengers-doomsday.jpg`, `frasier.jpg` — review cover art at 1200 × 675, in the `review-avengers-doomsday` and `review-frasier` repos.
 
-Exceptions: the top-level pictures use the same names in repos named after the file without its extension. `video-og` has the share card only. The review covers keep their own names in `review-avengers-doomsday` and `review-frasier`.
+Exceptions: the top-level pictures use the same names in repos named after the file without its extension. `video-og` has the share card only. `tip-og` holds its share card as `og-v2.png`, so the card without Chime has a new address and old copies stop showing. The review covers keep their own names in `review-avengers-doomsday` and `review-frasier`.
 
 The sites have no build step and no ready-made code packages.
