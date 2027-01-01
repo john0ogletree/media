@@ -2,7 +2,7 @@
 // The page loads its style sheets from john0ogletree.github.io/css, so the worker keeps them
 // with the page and the pictures it shows.
 
-const CACHE = 'media-page-v50';
+const CACHE = 'media-page-v51';
 const CSS = 'https://john0ogletree.github.io/css/kernel.css';
 const MEDIA_CSS = 'https://john0ogletree.github.io/css/media.css';
 const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';
@@ -32,6 +32,9 @@ const FILES = [
   'https://john0ogletree.github.io/snake-screenshot-phone/screenshot-phone.png',
   'https://john0ogletree.github.io/snake-screenshot-wide/screenshot-wide.png',
   'https://john0ogletree.github.io/snake-og/og.png',
+  'https://john0ogletree.github.io/2048-screenshot-phone/screenshot-phone.png',
+  'https://john0ogletree.github.io/2048-screenshot-wide/screenshot-wide.png',
+  'https://john0ogletree.github.io/2048-og/og.png',
   'https://john0ogletree.github.io/tip-og/og.png',
   'https://john0ogletree.github.io/og/og.png',
 ];
