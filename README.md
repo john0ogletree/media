@@ -50,10 +50,11 @@ The media page has its own web manifest and a small service worker (`manifest.we
 
 The media home page shows the john0ogletree.github.io/Link-in-bio and john0ogletree.github.io/resume screenshots, the review covers, the Minesweeper screenshots, the Snake screenshots, the 2048 screenshots, the Markdown Preview screenshots, then every share card.
 It loads the style sheets `kernel.css` and `media.css` from `john0ogletree.github.io/css` and the shared helper script `site.js?v=1` from `john0ogletree.github.io/js`.
+It also loads the shared search box script `search.embed.js` from `john0ogletree.github.io/search`; the search box filters the picture cards as you type.
 Its footer has an About this site note, an Updated January 1, 2027 date, a **Share this page** button, links to `john0ogletree.github.io/Link-in-bio`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
 The theme choice is saved in this browser only, in local storage under `jao-theme`, and is never sent anywhere.
 
-`404.html` is the shared not-found page. The service worker keeps the page, the pictures from the single-image repos, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v54`.
+`404.html` is the shared not-found page. The service worker keeps the page, the pictures from the single-image repos, the shared style sheets, and `site.js` for offline use in the saved copy `media-page-v55`.
 The page fills the screen at every width. The rows of screenshots and share cards show two pictures across at every width. The row of review covers shows two pictures across at every width. Text and spacing scale from a watch to a wide TV.
 
 ## File names and sizes
